@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8" />
+    <title> MahirPractiseSession</title>
+
+    <style>
+        * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        }
+
+        body {
+        height: 100vh;
+        font-family: 'Segoe UI';  /* , Tahoma, Geneva, Verdana, sans-serif */
+        background-color: #dcd3ff;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        }
+
+        .page-container {
+        width: 90%;
+        height: 90%;
+        background-color:transparent;
+        border-radius: 12px;
+        
+        display: flex ;
+        overflow: hidden;
+        gap: 20px;
+       
+       
+        }
+
+        .panel {
+        width: 50%;
+        padding: 20px;
+        overflow-y: auto ;
+        background-color: rgb(183, 160, 160);
+        border-right: 2px solid #bc7878;
+         scrollbar-width: none;
+         border-radius: 12px;
+         box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+          margin: 5px;
+        }
+
+        .panel:last-child {
+        border-right: none;
+        background-color: #10c0c0;
+        }
+
+        h1, h2, h3,h4, h5 {
+        color: black;
+        margin-bottom: 15px;
+        text-align: center;
+        }
+
+        form {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 15px;
+        }
+
+        .form-group {
+        width: 48%;
+        }
+
+        label {
+        font-weight: bold;
+        display: block;
+        margin-bottom: 5px;
+        }
+
+        input, select {
+        width: 100%;
+        padding: 8px;
+        margin-bottom: 10px;
+        border-radius: 5px;
+        border: 1px solid #999;
+        }
+
+        .checkbox-group, .radio-group {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .buttons {
+            width: 100%;
+            display: flex;
+            justify-content: space-between;
+            margin-top: 10px;
+        }
+
+        .buttons button {
+            width: 48%;
+            padding: 10px;
+            border: none;
+            border-radius: 8px;
+            color: white;
+            background-color: #d42677;
+            cursor: pointer;
+        }
+
+        .buttons button:hover {
+        background-color: #b9396a;
+        }
+
+
+        .profile-img {
+            text-align: center;
+            margin-bottom: 15px;
+        }
+
+        .profile-img img {
+            width: 140px;
+            height: 140px;
+            border-radius: 50%;
+            border: 2px solid #4fcfb1;
+         }
+
+        .skill-buttons button {
+            margin: 5px;
+            padding: 8px 12px;
+            border-radius: 5px;
+            background-color: #cf4f8b;
+            color: white;
+            border: none;
+        }
+
+        .skill-buttons button:hover {
+        background-color: #a07e35;
+        }
+
+        hr {
+        margin: 10px 0;
+        }
+
+        .section {
+        margin-bottom: 20px;
+        }
+
+        p {
+        margin: 5px 0;
+        }
+
+        .edu-table {
+            margin-top: 20px;
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        .edu-table th, .edu-table td {
+            border: 1px solid #444;
+            padding: 8px;
+            text-align: center;
+        }
+
+        .edu-table th {
+            background-color: #cce5ff;
+        }
+
+        .edu-table caption {
+            caption-side: top;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+
+    </style>
+    
+</head>
+
+<body>
+    <div class="page-container">
+
+        <div class="panel">
+            <h1>Student HUb</h1>
+            <h3>Create your Academic profile</h3>
+            <form action="submit" method="post">
+                <div class="form-group">
+                    <P style="font-size: large; font-weight: bold; color: #e8e7e8;">Personal Details</p>
+
+                </div>
+                <div class="form-group">    
+
+                </div>
+
+                <div class="form-group">
+                    <label>First Name</label>
+                    <input type="text" placeholder="enter your first name" required />
+                </div>
+                <div class="form-group">
+                    <label>Last name</label>
+                    <input type="text" placeholder="enter your last name" required>
+
+                </div>
+                <div class="form-group">
+                    <label>Email</label>
+                    <input type="email" placeholder="ex123@gmail.com" required>
+
+                </div>
+                <div class="form-group">
+                    <label for="">Phone</label>
+                    <input type="text" placeholder="+8801731849660" required>
+
+                </div>
+
+                <div class="form-group">
+                    <label for="">DateOfBirth</label>
+                    <input type="date" placeholder="mm/dd/yyyy">
+
+                </div>
+
+
+
+                <div class="form-group">
+
+                    <label for="">Country</label>
+                    <select name="" id="">
+                        <option value="">Bangladesh</option>
+                        <option value="">Thailand</option>
+                        <option value="">India</option>
+                    </select>
+
+
+
+                </div>
+
+
+                <div class="form-group">
+                    <P style="font-size: large; font-weight: bold; color: #e8e7e8;">Academic Information</p>
+
+
+
+                </div>
+
+                <div class="form-group">
+
+                </div>
+                <div class="form-group">
+                    <label for="">Student ID</label>
+                    <input type="text" placeholder="22-49485-3" required>
+
+
+                </div>
+
+                <div class="form-group">
+                    <label for="">Program</label>
+                    <select name="" id="">
+                        <option value="">CSE</option>
+                        <option value="">EEE</option>
+                        <option value="">BBA</option>
+                    </select>
+
+                </div>
+                
+                <div class="form-group">
+                    <label for="">Academic year:</label>
+                    <input type="text" placeholder="1-5">   
+
+                </div>
+                <div class="form-group">
+                    <label for="">Current CGPA</label>
+                    <input type="text" placeholder="4.00" required>
+
+                </div>
+
+                <!-- <div class="form-group">
+                    <label for="">Gender</label>
+                    <select name="" id="">
+                        <option value="">Male</option>
+                        <option value="">Female</option>
+                        <option value="">Other</option>
+                    </select>
+
+                </div> -->
+
+                <div class="form-group">
+                    <P style="font-size: large; font-weight: bold; color: #e8e7e8;">Preferred Study Mode</p>
+
+
+
+                </div>
+
+                <div class="form-group">
+
+                </div>
+
+                <div style="width: 100%;">
+                    <h4>Learning mode</h4>
+
+                    <div class="radio-group">
+                        <label for=""><input type="radio" name="mode">Online</label>
+                        <label for=""><input type="radio" name="mode">Offline</label>
+                        <label for=""><input type="radio" name="mode">Hybrid</label>
+                        <label for=""><input type="radio" name="mode">EveningClass</label>
+
+                    </div>
+
+
+
+                </div>
+
+                <div class="form-group">
+                    <P style="font-size: large; font-weight: bold; color: #e8e7e8;">Skills And Experinec</p>
+
+
+
+                </div>
+
+                <div class="form-group">
+
+                </div>
+
+                <div class="form-group">
+                    <P style="font-size: large; font-weight: bold; color: #e8e7e8;">Technical Skills</p>
+
+
+
+                </div>
+
+                <div class="form-group">
+
+                </div>
+
+                
+                
+
+                
+
+                <div style="width: 100%;">
+                    <div class="checkbox-group">
+                        <label for=""><input type="checkbox">HTML</label>
+                        <label for=""><input type="checkbox" name="" id="">CSS</label>
+                        <label for=""><input type="checkbox">JavaScript</label>
+                        <label for=""><input type="checkbox">PHP</label>
+                        <label for=""><input type="checkbox">Java</label>
+
+                    </div>
+
+
+                </div>
+
+
+                
+                <div class="form-group">
+                    <P style="font-size: large; font-weight: bold; color: #e8e7e8;">Programming Experinece</p>
+
+
+
+                </div>
+
+                <div class="form-group">
+
+                </div>
+
+                <div style="width: 100%;">
+                    <input type="range" max="10" >
+                    
+                    <h5>3 years </h5>
+
+                </div>
+                 <div class="form-group">
+                    <label for="">Portfolio(URL)</label>
+                    <input type="url" name="" id="" placeholder="https://mahir.com">
+
+                 </div>
+
+                 <div class="form-group">
+                    <label for=""> Linked In</label>
+                    <input type="url" name="" id="" placeholder="https://www.linkedin.com">
+
+                 </div>
+                <div style="width: 100%;">
+                     <div class="form-group">
+                        <label for="">Upload Resume</label>
+                        <input type="file" accept=".pdf,.dox">
+
+                     </div>
+
+                </div>
+
+                <div class="form-group">
+                    <label for=""> Career Goals</label>
+
+                </div>
+                <div class="form-group">
+
+                </div>
+
+
+                <div style="width: 100%;">
+                    <input type="texte" width="100%" placeholder="this is my  career goal.........................................................." >
+                    
+
+                </div>
+
+                <div class="form-group">
+                    <label for="">Preferred Start Date</label>
+                    <input type="date" placeholder="dd/mm/yyyy">
+
+                </div>
+
+                <div class="form-group">
+                    <label for=""> Favourite Color</label>
+                    <input type="text" placeholder="pin-kred">
+
+                </div>
+
+                
+
+                <div class="buttons">
+                    
+                    <button type="submit">Complete Registration</button>
+
+                </div>
+
+
+                
+
+
+
+
+
+            </form>
+
+        </div>
+
+
+        <div class="panel">
+
+            <h1>Mahirs CV</h1>
+            <div class="profile-img">
+                <img src="mahir.jpg" alt="mahirspicture">
+
+            </div>
+            <h2>Sajid Hasan Mahir</h2>
+            <h5>Bachelor in Computer Science and Engineering</h5>
+            
+            <div class="section">
+                <h3>COntact Info</h3>
+                <hr>
+                <p>Email:sajidhasanmahir2003@gmail.com</p>
+                <p>Phone:01731849660</p>
+                
+
+            </div>
+
+            <div class="section">
+                <h3>Technical Skills</h3>
+                <hr>
+                <div class="skill-buttons">
+                    <button>HTML</button>
+                    <button>CSS</button>
+                    <Button>JAVASCRIPT</Button>
+                    <button>PHP</button>
+
+                </div>
+
+            </div>
+
+            <div class="section">
+                <h3>Experience</h3>
+                <hr>
+                <p>Java swing project </p><br>
+                <p>c# Desktop application</p><br>
+
+            </div>
+
+            <div class="section">
+                <h3>Educational Result</h3>
+                <table class="edu-table">
+                    <hr>
+                    <tr>
+                        <th>Level</th>
+                        <th>Institution</th>
+                        <th>Result (GPA)</th>
+                    </tr>
+                    <tr>
+                        <td>School</td>
+                        <td>Chittagong Govt. High School</td>
+                        <td>5.00</td>
+                    </tr>
+                    <tr>
+                        <td>College</td>
+                        <td>Dilwara Jahan Memorial College</td>
+                        <td>5.00</td>
+                    </tr>
+
+                    <tr>
+                        <td>University</td>
+                        <td>American International University Bangladesh</td>
+                        <td>3.83</td>
+                    </tr>
+                </table>
+
+
+            </div>
+
+
+
+        </div>
+
+    </div>
+    
+</body>
+</html>
